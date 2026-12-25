@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 2,
+  "project": "Salt & Serenity",
+  "view": "sailing",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "atlasWidth": 2048,
+  "atlasHeight": 1024,
+  "columns": 4,
+  "rows": 2,
+  "anchor": {
+    "x": 256,
+    "y": 345
+  },
+  "alpha": true,
+  "directions": [
+    {
+      "index": 0,
+      "heading": "N",
+      "clockwiseDegrees": 0,
+      "sourceRect": {
+        "x": 0,
+        "y": 0,
+        "width": 512,
+        "height": 512
+      },
+      "baseSprite": {
+        "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_n.png",
+        "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_n.png"
+      }
+    },
+    {
+      "index": 1,
+      "heading": "NE",
+      "clockwiseDegrees": 45,
+      "sourceRect": {
+        "x": 512,
+        "y": 0,
+        "width": 512,
+        "height": 512
+      },
+      "baseSprite": {
+        "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_ne.png",
+        "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_ne.png"
+      }
+    },
+    {
+      "index": 2,
+      "heading": "E",
+      "clockwiseDegrees": 90,
+      "sourceRect": {
+        "x": 1024,
+        "y": 0,
+        "width": 512,
+        "height": 512
+      },
+      "baseSprite": {
+        "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_e.png",
+        "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_e.png"
+      }
+    },
+    {
+      "index": 3,
+      "heading": "SE",
+      "clockwiseDegrees": 135,
+      "sourceRect": {
+        "x": 1536,
+        "y": 0,
+        "width": 512,
+        "height": 512
+      },
+      "baseSprite": {
+        "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_se.png",
+        "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_se.png"
+      }
+    },
+    {
+      "index": 4,
+      "heading": "S",
+      "clockwiseDegrees": 180,
+      "sourceRect": {
+        "x": 0,
+        "y": 512,
+        "width": 512,
+        "height": 512
+      },
+      "baseSprite": {
+        "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_s.png",
+        "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_s.png"
+      }
+    },
+    {
+      "index": 5,
+      "heading": "SW",
+      "clockwiseDegrees": 225,
+      "sourceRect": {
+        "x": 512,
+        "y": 512,
+        "width": 512,
+        "height": 512
+      },
+      "baseSprite": {
+        "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_sw.png",
+        "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_sw.png"
+      }
+    },
+    {
+      "index": 6,
+      "heading": "W",
+      "clockwiseDegrees": 270,
+      "sourceRect": {
+        "x": 1024,
+        "y": 512,
+        "width": 512,
+        "height": 512
+      },
+      "baseSprite": {
+        "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_w.png",
+        "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_w.png"
+      }
+    },
+    {
+      "index": 7,
+      "heading": "NW",
+      "clockwiseDegrees": 315,
+      "sourceRect": {
+        "x": 1536,
+        "y": 512,
+        "width": 512,
+        "height": 512
+      },
+      "baseSprite": {
+        "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_nw.png",
+        "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/base/ship_nw.png"
+      }
+    }
+  ],
+  "base": {
+    "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/ship_base.png",
+    "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/ship_base.png"
+  },
+  "upgrades": {
+    "hull": {
+      "description": "Carved brass reinforcement bands, rope fenders and rivets",
+      "activation": "installed visual upgrade is active",
+      "atlas": {
+        "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/upgrade_hull.png",
+        "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/upgrade_hull.png"
+      }
+    },
+    "sail": {
+      "description": "Additional ivory jib and ornate jade-and-gold sail edging",
+      "activation": "installed visual upgrade is active",
+      "atlas": {
+        "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/upgrade_sail.png",
+        "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/upgrade_sail.png"
+      }
+    },
+    "cabin": {
+      "description": "Amber skylight, brass chimney and carved exterior lockers",
+      "activation": "installed visual upgrade is active",
+      "atlas": {
+        "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/upgrade_cabin.png",
+        "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/upgrade_cabin.png"
+      }
+    },
+    "fishing": {
+      "description": "Crane, suspended net and rod rack",
+      "activation": "installed visual upgrade is active",
+      "atlas": {
+        "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/upgrade_fishing.png",
+        "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/upgrade_fishing.png"
+      }
+    },
+    "livewell": {
+      "description": "Reinforced empty livewell",
+      "activation": "installed visual upgrade is active",
+      "atlas": {
+        "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/upgrade_livewell.png",
+        "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/upgrade_livewell.png"
+      }
+    },
+    "lighting": {
+      "description": "Natural scale amber lanterns",
+      "activation": "installed visual upgrade is active",
+      "atlas": {
+        "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/upgrade_lighting.png",
+        "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/upgrade_lighting.png"
+      }
+    },
+    "providence": {
+      "description": "Turquoise Providence crystal focus",
+      "activation": "installed visual upgrade is active",
+      "atlas": {
+        "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/upgrade_providence.png",
+        "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/upgrade_providence.png"
+      }
+    }
+  },
+  "drawOrder": [
+    "base",
+    "hull",
+    "livewell",
+    "cabin",
+    "providence",
+    "sail",
+    "fishing",
+    "lighting"
+  ],
+  "allUpgradesPreview": {
+    "path": "salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/ship_full_upgrade_preview.png",
+    "url": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/09_painted_directional_sailing/atlases/ship_full_upgrade_preview.png"
+  },
+  "notes": [
+    "Original master-inspired hand-painted art, mechanically registered to the first sailing pack at 4/3 normalized scale.",
+    "The base sprites and independent overlays use matching 512px cells. Keep the old displayed world size by normalizing source pixels to the original destination width; visual zoom is separate.",
+    "All groups show one enhanced visual per category, not separate art for every stat tier.",
+    "All eight all-installed compositions were checked offline; individual painted shapes may have minor perspective and occlusion variation. Test actual upgrade combinations and heading transitions in Playground.",
+    "Full upgrade preview is a standalone composite reference, not another layer."
+  ],
+  "artVersion": "painted-hd-v2"
+}
