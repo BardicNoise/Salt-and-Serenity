@@ -1,0 +1,708 @@
+{
+  "schemaVersion": 1,
+  "logicalSize": [
+    1024,
+    1536
+  ],
+  "orientation": "bow-bottom-stern-cabin-top",
+  "anchor": [
+    512,
+    768
+  ],
+  "footRadius": 18,
+  "bodyVariants": {
+    "starter": {
+      "starter": "hull_starter_cabin_starter.webp",
+      "upgraded": "hull_starter_cabin_upgraded.webp"
+    },
+    "reinforced": {
+      "starter": "hull_reinforced_cabin_starter.webp",
+      "upgraded": "hull_reinforced_cabin_upgraded.webp"
+    }
+  },
+  "atlases": {
+    "equipment_starter.webp": [
+      1024,
+      408
+    ],
+    "equipment_upgrade.webp": [
+      1024,
+      610
+    ]
+  },
+  "walkablePolygon": [
+    [
+      332,
+      454
+    ],
+    [
+      692,
+      454
+    ],
+    [
+      740,
+      536
+    ],
+    [
+      794,
+      658
+    ],
+    [
+      816,
+      764
+    ],
+    [
+      802,
+      868
+    ],
+    [
+      760,
+      946
+    ],
+    [
+      700,
+      1022
+    ],
+    [
+      628,
+      1082
+    ],
+    [
+      562,
+      1116
+    ],
+    [
+      464,
+      1116
+    ],
+    [
+      396,
+      1082
+    ],
+    [
+      322,
+      1024
+    ],
+    [
+      256,
+      954
+    ],
+    [
+      208,
+      870
+    ],
+    [
+      174,
+      768
+    ],
+    [
+      172,
+      662
+    ],
+    [
+      206,
+      570
+    ],
+    [
+      262,
+      494
+    ]
+  ],
+  "spawn": [
+    512,
+    892
+  ],
+  "cabinDoor": {
+    "position": [
+      508,
+      452
+    ],
+    "interaction": [
+      508,
+      490
+    ],
+    "radius": 52
+  },
+  "livewellWaterPolygon": [
+    [
+      440,
+      590
+    ],
+    [
+      570,
+      590
+    ],
+    [
+      576,
+      602
+    ],
+    [
+      576,
+      788
+    ],
+    [
+      564,
+      800
+    ],
+    [
+      442,
+      800
+    ],
+    [
+      434,
+      788
+    ],
+    [
+      434,
+      606
+    ]
+  ],
+  "bowOcclusionPolygon": [
+    [
+      90,
+      898
+    ],
+    [
+      168,
+      892
+    ],
+    [
+      210,
+      964
+    ],
+    [
+      274,
+      1030
+    ],
+    [
+      360,
+      1084
+    ],
+    [
+      426,
+      1124
+    ],
+    [
+      472,
+      1082
+    ],
+    [
+      514,
+      1084
+    ],
+    [
+      560,
+      1086
+    ],
+    [
+      596,
+      1126
+    ],
+    [
+      672,
+      1090
+    ],
+    [
+      744,
+      1038
+    ],
+    [
+      808,
+      964
+    ],
+    [
+      862,
+      890
+    ],
+    [
+      948,
+      894
+    ],
+    [
+      986,
+      1512
+    ],
+    [
+      40,
+      1512
+    ]
+  ],
+  "character": {
+    "referenceVisibleHeight": 144,
+    "farHeight": 120,
+    "nearHeight": 151,
+    "scaleByY": [
+      450,
+      1100
+    ],
+    "anchor": "feet",
+    "movementSpeedPxPerSecond": 145
+  },
+  "stations": [
+    {
+      "id": "rodRack",
+      "tier": 1,
+      "atlas": "equipment_starter.webp",
+      "src": [
+        4,
+        4,
+        164,
+        400
+      ],
+      "dst": [
+        114,
+        326,
+        164,
+        400
+      ],
+      "collisionRect": [
+        166,
+        662,
+        96,
+        64
+      ],
+      "interaction": [
+        288,
+        668
+      ],
+      "sortY": 726,
+      "interactionRadius": 60,
+      "renderMode": "registered_patch",
+      "unlock": "starter"
+    },
+    {
+      "id": "prepTable",
+      "tier": 1,
+      "atlas": "equipment_starter.webp",
+      "src": [
+        176,
+        4,
+        146,
+        324
+      ],
+      "dst": [
+        714,
+        558,
+        146,
+        324
+      ],
+      "collisionRect": [
+        746,
+        764,
+        104,
+        100
+      ],
+      "interaction": [
+        692,
+        764
+      ],
+      "sortY": 864,
+      "interactionRadius": 60,
+      "renderMode": "registered_patch",
+      "unlock": "starter"
+    },
+    {
+      "id": "livewell",
+      "tier": 1,
+      "atlas": "equipment_starter.webp",
+      "src": [
+        330,
+        4,
+        216,
+        278
+      ],
+      "dst": [
+        400,
+        560,
+        216,
+        278
+      ],
+      "collisionRect": [
+        408,
+        560,
+        206,
+        276
+      ],
+      "interaction": [
+        368,
+        700
+      ],
+      "sortY": 836,
+      "interactionRadius": 60,
+      "renderMode": "registered_patch",
+      "unlock": "starter"
+    },
+    {
+      "id": "bait",
+      "tier": 1,
+      "atlas": "equipment_starter.webp",
+      "src": [
+        554,
+        4,
+        180,
+        184
+      ],
+      "dst": [
+        248,
+        946,
+        180,
+        184
+      ],
+      "collisionRect": [
+        248,
+        1008,
+        176,
+        118
+      ],
+      "interaction": [
+        422,
+        984
+      ],
+      "sortY": 1126,
+      "interactionRadius": 60,
+      "renderMode": "registered_patch",
+      "unlock": "starter"
+    },
+    {
+      "id": "crystal",
+      "tier": 1,
+      "atlas": "equipment_starter.webp",
+      "src": [
+        742,
+        4,
+        132,
+        144
+      ],
+      "dst": [
+        452,
+        948,
+        132,
+        144
+      ],
+      "collisionRect": [
+        458,
+        1028,
+        118,
+        58
+      ],
+      "interaction": [
+        512,
+        928
+      ],
+      "sortY": 1086,
+      "interactionRadius": 60,
+      "renderMode": "registered_patch",
+      "unlock": "starter"
+    },
+    {
+      "id": "rodRack",
+      "tier": 2,
+      "atlas": "equipment_upgrade.webp",
+      "src": [
+        4,
+        4,
+        164,
+        396
+      ],
+      "dst": [
+        114,
+        324,
+        164,
+        396
+      ],
+      "collisionRect": [
+        166,
+        662,
+        96,
+        64
+      ],
+      "interaction": [
+        288,
+        668
+      ],
+      "sortY": 726,
+      "interactionRadius": 60,
+      "renderMode": "registered_patch",
+      "unlock": "upgrade_variant"
+    },
+    {
+      "id": "prepTable",
+      "tier": 2,
+      "atlas": "equipment_upgrade.webp",
+      "src": [
+        176,
+        4,
+        144,
+        272
+      ],
+      "dst": [
+        716,
+        538,
+        144,
+        272
+      ],
+      "collisionRect": [
+        746,
+        724,
+        104,
+        78
+      ],
+      "interaction": [
+        690,
+        744
+      ],
+      "sortY": 802,
+      "interactionRadius": 60,
+      "renderMode": "registered_patch",
+      "unlock": "upgrade_variant"
+    },
+    {
+      "id": "livewell",
+      "tier": 2,
+      "atlas": "equipment_upgrade.webp",
+      "src": [
+        328,
+        4,
+        216,
+        282
+      ],
+      "dst": [
+        400,
+        556,
+        216,
+        282
+      ],
+      "collisionRect": [
+        404,
+        558,
+        210,
+        278
+      ],
+      "interaction": [
+        368,
+        700
+      ],
+      "sortY": 836,
+      "interactionRadius": 60,
+      "renderMode": "registered_patch",
+      "unlock": "upgrade_variant"
+    },
+    {
+      "id": "bait",
+      "tier": 2,
+      "atlas": "equipment_upgrade.webp",
+      "src": [
+        552,
+        4,
+        212,
+        206
+      ],
+      "dst": [
+        214,
+        926,
+        212,
+        206
+      ],
+      "collisionRect": [
+        216,
+        1012,
+        206,
+        116
+      ],
+      "interaction": [
+        422,
+        984
+      ],
+      "sortY": 1128,
+      "interactionRadius": 60,
+      "renderMode": "registered_patch",
+      "unlock": "upgrade_variant"
+    },
+    {
+      "id": "crystal",
+      "tier": 2,
+      "atlas": "equipment_upgrade.webp",
+      "src": [
+        772,
+        4,
+        134,
+        156
+      ],
+      "dst": [
+        448,
+        936,
+        134,
+        156
+      ],
+      "collisionRect": [
+        454,
+        1028,
+        126,
+        60
+      ],
+      "interaction": [
+        512,
+        928
+      ],
+      "sortY": 1088,
+      "interactionRadius": 60,
+      "renderMode": "registered_patch",
+      "unlock": "upgrade_variant"
+    },
+    {
+      "id": "trolling",
+      "tier": 1,
+      "atlas": "equipment_upgrade.webp",
+      "src": [
+        4,
+        408,
+        141,
+        179
+      ],
+      "dst": [
+        135,
+        183,
+        141,
+        179
+      ],
+      "collisionRect": [
+        210,
+        300,
+        56,
+        60
+      ],
+      "interaction": [
+        340,
+        490
+      ],
+      "sortY": 360,
+      "interactionRadius": 60,
+      "renderMode": "registered_patch",
+      "unlock": "existing_equipment_unlock"
+    },
+    {
+      "id": "crabPots",
+      "tier": 1,
+      "atlas": "equipment_upgrade.webp",
+      "src": [
+        153,
+        408,
+        134,
+        198
+      ],
+      "dst": [
+        678,
+        312,
+        134,
+        198
+      ],
+      "collisionRect": [
+        686,
+        456,
+        112,
+        50
+      ],
+      "interaction": [
+        648,
+        492
+      ],
+      "sortY": 506,
+      "interactionRadius": 60,
+      "renderMode": "registered_patch",
+      "unlock": "existing_equipment_unlock"
+    },
+    {
+      "id": "net",
+      "tier": 1,
+      "atlas": "equipment_upgrade.webp",
+      "src": [
+        295,
+        408,
+        78,
+        194
+      ],
+      "dst": [
+        152,
+        730,
+        78,
+        194
+      ],
+      "collisionRect": [
+        164,
+        848,
+        64,
+        68
+      ],
+      "interaction": [
+        266,
+        866
+      ],
+      "sortY": 916,
+      "interactionRadius": 60,
+      "renderMode": "registered_patch",
+      "unlock": "existing_equipment_unlock"
+    },
+    {
+      "id": "deepwater",
+      "tier": 1,
+      "atlas": "equipment_upgrade.webp",
+      "src": [
+        381,
+        408,
+        150,
+        148
+      ],
+      "dst": [
+        714,
+        788,
+        150,
+        148
+      ],
+      "collisionRect": [
+        722,
+        886,
+        132,
+        46
+      ],
+      "interaction": [
+        678,
+        890
+      ],
+      "sortY": 932,
+      "interactionRadius": 60,
+      "renderMode": "registered_patch",
+      "unlock": "existing_equipment_unlock"
+    },
+    {
+      "id": "longline",
+      "tier": 1,
+      "atlas": "equipment_upgrade.webp",
+      "src": [
+        539,
+        408,
+        138,
+        120
+      ],
+      "dst": [
+        666,
+        942,
+        138,
+        120
+      ],
+      "collisionRect": [
+        674,
+        1014,
+        116,
+        46
+      ],
+      "interaction": [
+        628,
+        1006
+      ],
+      "sortY": 1060,
+      "interactionRadius": 60,
+      "renderMode": "registered_patch",
+      "unlock": "existing_equipment_unlock"
+    }
+  ]
+}
