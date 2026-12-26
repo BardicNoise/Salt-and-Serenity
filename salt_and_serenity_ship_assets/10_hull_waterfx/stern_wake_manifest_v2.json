@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 2,
+  "dimensions": [
+    2048,
+    1024
+  ],
+  "frameSize": [
+    512,
+    512
+  ],
+  "anchor": [
+    256,
+    345
+  ],
+  "directionOrder": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "drawPass": "under vessel",
+  "states": [
+    "cruise",
+    "fast"
+  ],
+  "sternAttachment": [
+    {
+      "direction": "N",
+      "xy": [
+        256,
+        402
+      ],
+      "trailingScreenAngleDeg": 90
+    },
+    {
+      "direction": "NE",
+      "xy": [
+        149,
+        378
+      ],
+      "trailingScreenAngleDeg": 145
+    },
+    {
+      "direction": "E",
+      "xy": [
+        112,
+        348
+      ],
+      "trailingScreenAngleDeg": 180
+    },
+    {
+      "direction": "SE",
+      "xy": [
+        154,
+        342
+      ],
+      "trailingScreenAngleDeg": 215
+    },
+    {
+      "direction": "S",
+      "xy": [
+        256,
+        306
+      ],
+      "trailingScreenAngleDeg": 270
+    },
+    {
+      "direction": "SW",
+      "xy": [
+        365,
+        343
+      ],
+      "trailingScreenAngleDeg": 325
+    },
+    {
+      "direction": "W",
+      "xy": [
+        402,
+        348
+      ],
+      "trailingScreenAngleDeg": 0
+    },
+    {
+      "direction": "NW",
+      "xy": [
+        370,
+        378
+      ],
+      "trailingScreenAngleDeg": 35
+    }
+  ],
+  "source": "Existing painted water effects atlas Row 3, broad turbulent foam artwork",
+  "notes": "A single short broad whitewater patch; feathered trailing edge and transparent blue water. Original directional anchors, frame geometry, and unmodified world-space trail. Keep independent soft port/starboard animation of this continuous patch. Hide entirely at rest/anchored.",
+  "files": {
+    "cruise": "stern_wake_cruise_v2.png",
+    "fast": "stern_wake_fast_v2.png"
+  }
+}
