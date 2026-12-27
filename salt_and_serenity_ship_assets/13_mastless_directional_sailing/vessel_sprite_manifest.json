@@ -1,0 +1,364 @@
+{
+  "schema_version": 1,
+  "project": "Salt & Serenity",
+  "asset_set": "Mastless base vessel / 8-direction sailing",
+  "model": {
+    "filename": "Salt-and-Serenity-Mastless-Vessel.glb",
+    "triangles": 657343,
+    "source_triangles": 4979788,
+    "sha256": "1aa22f186e6eb3373deb3a7d42626337189d8230e92e591cdc0e8b4a415ef3db",
+    "coordinate_system": "glTF: +Y up, +Z bow, +X starboard, length about 0.977 model units"
+  },
+  "render": {
+    "size_px": [
+      1024,
+      1024
+    ],
+    "format": "RGBA PNG",
+    "camera_projection": "orthographic",
+    "camera_elevation_deg": 38,
+    "camera_target_model_units": [
+      0.0,
+      0.16,
+      0.0
+    ],
+    "orthographic_width_model_units": 1.12,
+    "supersampling": "2x",
+    "lighting": "constant model-space lighting, original embedded base-color texture",
+    "background": "transparent",
+    "water_effects": "none",
+    "crop": "none; preserve common canvas and pivot"
+  },
+  "provisional_anchors_model_units": {
+    "waterline_pivot": [
+      0,
+      0.06,
+      0
+    ],
+    "bow_waterline": [
+      0,
+      0.06,
+      0.43
+    ],
+    "stern_waterline": [
+      0,
+      0.06,
+      -0.43
+    ],
+    "ward_socket": [
+      0,
+      0.137,
+      0.335
+    ],
+    "engine_roof_socket": [
+      0,
+      0.325,
+      -0.2
+    ]
+  },
+  "direction_mapping": "Heading shown on screen: north=bow up, east=bow right, south=bow down, west=bow left. Diagonals follow screen heading.",
+  "notes": [
+    "Waterline y=0.06 is a starting estimate; validate immersion and wake placement when integrating.",
+    "Ward and engine anchors are suggested positions, not approved collision or upgrade mounts. The engine and ward are not baked into the vessel.",
+    "For equipment stacking, create orientation-specific occlusion/depth masks from the same model if needed; do not indiscriminately draw an attachment over the whole boat.",
+    "Keep the existing deck view, collision and Liv depth sorting unchanged. This pack is for sailing sprites only."
+  ],
+  "directions": {
+    "south": {
+      "filename": "vessel_south.png",
+      "camera_azimuth_deg": 0,
+      "opaque_bounds_xyxy": [
+        281,
+        210,
+        743,
+        864
+      ],
+      "pixel_pivot_xy": [
+        512.0,
+        584.05
+      ],
+      "anchors_px": {
+        "waterline_pivot": [
+          512.0,
+          584.05
+        ],
+        "bow_waterline": [
+          512.0,
+          826.09
+        ],
+        "stern_waterline": [
+          512.0,
+          342.0
+        ],
+        "ward_socket": [
+          512.0,
+          717.14
+        ],
+        "engine_roof_socket": [
+          512.0,
+          280.54
+        ]
+      },
+      "sha256": "ca8e13f471bb3f2fe448b3502d9938b49c298c1fd494b60ea1d95efd39eb5af6"
+    },
+    "southwest": {
+      "filename": "vessel_southwest.png",
+      "camera_azimuth_deg": 45,
+      "opaque_bounds_xyxy": [
+        174,
+        236,
+        895,
+        797
+      ],
+      "pixel_pivot_xy": [
+        512.0,
+        584.05
+      ],
+      "anchors_px": {
+        "waterline_pivot": [
+          512.0,
+          584.05
+        ],
+        "bow_waterline": [
+          234.01,
+          755.2
+        ],
+        "stern_waterline": [
+          789.99,
+          412.9
+        ],
+        "ward_socket": [
+          295.42,
+          661.91
+        ],
+        "engine_roof_socket": [
+          641.3,
+          313.52
+        ]
+      },
+      "sha256": "81f4705f062a9d734d498cd52eab2f8b752bdeccca93f0aadb7dc0a331b455c6"
+    },
+    "west": {
+      "filename": "vessel_west.png",
+      "camera_azimuth_deg": 90,
+      "opaque_bounds_xyxy": [
+        66,
+        332,
+        958,
+        730
+      ],
+      "pixel_pivot_xy": [
+        512.0,
+        584.05
+      ],
+      "anchors_px": {
+        "waterline_pivot": [
+          512.0,
+          584.05
+        ],
+        "bow_waterline": [
+          118.86,
+          584.05
+        ],
+        "stern_waterline": [
+          905.14,
+          584.05
+        ],
+        "ward_socket": [
+          205.71,
+          528.57
+        ],
+        "engine_roof_socket": [
+          694.86,
+          393.12
+        ]
+      },
+      "sha256": "7b0cfa9b1bbe9fc8aa62301d0e2378a604ad0c0a55a8466c030bf1d1c353946a"
+    },
+    "northwest": {
+      "filename": "vessel_northwest.png",
+      "camera_azimuth_deg": 135,
+      "opaque_bounds_xyxy": [
+        174,
+        253,
+        895,
+        811
+      ],
+      "pixel_pivot_xy": [
+        512.0,
+        584.05
+      ],
+      "anchors_px": {
+        "waterline_pivot": [
+          512.0,
+          584.05
+        ],
+        "bow_waterline": [
+          234.01,
+          412.9
+        ],
+        "stern_waterline": [
+          789.99,
+          755.2
+        ],
+        "ward_socket": [
+          295.42,
+          395.23
+        ],
+        "engine_roof_socket": [
+          641.3,
+          472.73
+        ]
+      },
+      "sha256": "19a73b108768bc7c4174aea6b2c70220d543c3c9b79660daafc9d509e2e4ad5e"
+    },
+    "north": {
+      "filename": "vessel_north.png",
+      "camera_azimuth_deg": 180,
+      "opaque_bounds_xyxy": [
+        281,
+        177,
+        743,
+        853
+      ],
+      "pixel_pivot_xy": [
+        512.0,
+        584.05
+      ],
+      "anchors_px": {
+        "waterline_pivot": [
+          512.0,
+          584.05
+        ],
+        "bow_waterline": [
+          512.0,
+          342.0
+        ],
+        "stern_waterline": [
+          512.0,
+          826.09
+        ],
+        "ward_socket": [
+          512.0,
+          340.0
+        ],
+        "engine_roof_socket": [
+          512.0,
+          505.7
+        ]
+      },
+      "sha256": "cb9751e65a82653eb2a1471ab37a7b16c5d117ee25c50ef8413091cfd776dd5d"
+    },
+    "northeast": {
+      "filename": "vessel_northeast.png",
+      "camera_azimuth_deg": 225,
+      "opaque_bounds_xyxy": [
+        129,
+        253,
+        849,
+        811
+      ],
+      "pixel_pivot_xy": [
+        512.0,
+        584.05
+      ],
+      "anchors_px": {
+        "waterline_pivot": [
+          512.0,
+          584.05
+        ],
+        "bow_waterline": [
+          789.99,
+          412.9
+        ],
+        "stern_waterline": [
+          234.01,
+          755.2
+        ],
+        "ward_socket": [
+          728.58,
+          395.23
+        ],
+        "engine_roof_socket": [
+          382.7,
+          472.73
+        ]
+      },
+      "sha256": "041e33e300de16ce9b17ac63af3e6ebbcf22bd5f6abad8c76cacba5b1a118cd4"
+    },
+    "east": {
+      "filename": "vessel_east.png",
+      "camera_azimuth_deg": 270,
+      "opaque_bounds_xyxy": [
+        66,
+        332,
+        958,
+        730
+      ],
+      "pixel_pivot_xy": [
+        512.0,
+        584.05
+      ],
+      "anchors_px": {
+        "waterline_pivot": [
+          512.0,
+          584.05
+        ],
+        "bow_waterline": [
+          905.14,
+          584.05
+        ],
+        "stern_waterline": [
+          118.86,
+          584.05
+        ],
+        "ward_socket": [
+          818.29,
+          528.57
+        ],
+        "engine_roof_socket": [
+          329.14,
+          393.12
+        ]
+      },
+      "sha256": "90061af030fc7372186edb2199ebc56fd353012ed7ef709fd622912cea8dab33"
+    },
+    "southeast": {
+      "filename": "vessel_southeast.png",
+      "camera_azimuth_deg": 315,
+      "opaque_bounds_xyxy": [
+        129,
+        236,
+        850,
+        797
+      ],
+      "pixel_pivot_xy": [
+        512.0,
+        584.05
+      ],
+      "anchors_px": {
+        "waterline_pivot": [
+          512.0,
+          584.05
+        ],
+        "bow_waterline": [
+          789.99,
+          755.2
+        ],
+        "stern_waterline": [
+          234.01,
+          412.9
+        ],
+        "ward_socket": [
+          728.58,
+          661.91
+        ],
+        "engine_roof_socket": [
+          382.7,
+          313.52
+        ]
+      },
+      "sha256": "6d53d8b0d7162be91bc66035d4da8771f2b057e22e6a430076103d43c0d41cd9"
+    }
+  }
+}
