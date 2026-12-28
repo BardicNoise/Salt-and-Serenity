@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 1,
+  "equipmentId": "livewell",
+  "variant": "starter",
+  "state": "prototype_needs_in_game_QA",
+  "sharedMount": {
+    "description": "Centered, forward of cabin and aft of ward; walks around both sides",
+    "modelXYZ": [
+      0,
+      0.137,
+      0.12
+    ],
+    "footprintWidthModel": 0.18,
+    "footprintLengthModel": 0.16
+  },
+  "deck": {
+    "baseAsset": "12_modular_deck_v2/deck_base.png",
+    "foregroundAsset": "12_modular_deck_v2/bow_foreground.png",
+    "canvasSize": [
+      1024,
+      1536
+    ],
+    "image": "livewell_deck_empty.png",
+    "sourceRect": [
+      170,
+      206,
+      1000,
+      750
+    ],
+    "drawRect": [
+      400,
+      654,
+      224,
+      168
+    ],
+    "footprintPolygon": [
+      [
+        410,
+        705
+      ],
+      [
+        614,
+        705
+      ],
+      [
+        621,
+        812
+      ],
+      [
+        403,
+        812
+      ]
+    ],
+    "groundAnchor": [
+      512,
+      812
+    ],
+    "interactionPoints": [
+      [
+        365,
+        760
+      ],
+      [
+        659,
+        760
+      ]
+    ],
+    "depthSort": "Use projected deck groundAnchor Y; do not use sprite top or image center."
+  },
+  "sailing": {
+    "baseFolder": "salt_and_serenity_ship_assets/13_mastless_directional_sailing",
+    "baseCanvasSize": [
+      1024,
+      1024
+    ],
+    "pivot": [
+      512,
+      584.05
+    ],
+    "atlas": "livewell_sailing_empty_atlas.png",
+    "atlasSize": [
+      1774,
+      887
+    ],
+    "referenceManifest": "salt_and_serenity_ship_assets/13_mastless_directional_sailing/vessel_sprite_manifest.json",
+    "directions": {
+      "south": {
+        "sourceRect": [
+          45,
+          91,
+          352,
+          268
+        ],
+        "drawRect": [
+          430,
+          515,
+          165,
+          126
+        ],
+        "mountPx": [
+          512.0,
+          596.12
+        ],
+        "cabinOcclusionPolygon": []
+      },
+      "southwest": {
+        "sourceRect": [
+          472,
+          78,
+          382,
+          305
+        ],
+        "drawRect": [
+          324,
+          468,
+          220,
+          176
+        ],
+        "mountPx": [
+          434.42,
+          576.34
+        ],
+        "cabinOcclusionPolygon": []
+      },
+      "west": {
+        "sourceRect": [
+          930,
+          108,
+          350,
+          244
+        ],
+        "drawRect": [
+          329,
+          477,
+          146,
+          102
+        ],
+        "mountPx": [
+          402.29,
+          528.57
+        ],
+        "cabinOcclusionPolygon": []
+      },
+      "northwest": {
+        "sourceRect": [
+          1368,
+          76,
+          368,
+          307
+        ],
+        "drawRect": [
+          324,
+          364,
+          220,
+          184
+        ],
+        "mountPx": [
+          434.42,
+          480.81
+        ],
+        "cabinOcclusionPolygon": [
+          [
+            800,
+            492
+          ],
+          [
+            654,
+            392
+          ],
+          [
+            562,
+            420
+          ],
+          [
+            474,
+            490
+          ],
+          [
+            461,
+            516
+          ],
+          [
+            458,
+            553
+          ],
+          [
+            480,
+            560
+          ],
+          [
+            482,
+            617
+          ],
+          [
+            638,
+            703
+          ],
+          [
+            785,
+            631
+          ],
+          [
+            799,
+            605
+          ]
+        ]
+      },
+      "north": {
+        "sourceRect": [
+          46,
+          540,
+          350,
+          262
+        ],
+        "drawRect": [
+          430,
+          382,
+          165,
+          124
+        ],
+        "mountPx": [
+          512.0,
+          461.03
+        ],
+        "cabinOcclusionPolygon": [
+          [
+            380,
+            451
+          ],
+          [
+            512,
+            429
+          ],
+          [
+            646,
+            451
+          ],
+          [
+            654,
+            489
+          ],
+          [
+            646,
+            580
+          ],
+          [
+            626,
+            708
+          ],
+          [
+            394,
+            708
+          ],
+          [
+            375,
+            580
+          ],
+          [
+            375,
+            489
+          ]
+        ]
+      },
+      "northeast": {
+        "sourceRect": [
+          475,
+          518,
+          375,
+          310
+        ],
+        "drawRect": [
+          480,
+          366,
+          220,
+          182
+        ],
+        "mountPx": [
+          589.58,
+          480.81
+        ],
+        "cabinOcclusionPolygon": [
+          [
+            224,
+            492
+          ],
+          [
+            370,
+            392
+          ],
+          [
+            462,
+            420
+          ],
+          [
+            550,
+            490
+          ],
+          [
+            563,
+            516
+          ],
+          [
+            566,
+            553
+          ],
+          [
+            544,
+            560
+          ],
+          [
+            542,
+            617
+          ],
+          [
+            386,
+            703
+          ],
+          [
+            239,
+            631
+          ],
+          [
+            225,
+            605
+          ]
+        ]
+      },
+      "east": {
+        "sourceRect": [
+          937,
+          553,
+          350,
+          242
+        ],
+        "drawRect": [
+          549,
+          478,
+          146,
+          101
+        ],
+        "mountPx": [
+          621.71,
+          528.57
+        ],
+        "cabinOcclusionPolygon": []
+      },
+      "southeast": {
+        "sourceRect": [
+          1365,
+          518,
+          375,
+          310
+        ],
+        "drawRect": [
+          480,
+          462,
+          220,
+          182
+        ],
+        "mountPx": [
+          589.58,
+          576.34
+        ],
+        "cabinOcclusionPolygon": []
+      }
+    }
+  },
+  "stateRules": {
+    "installed": "Only show if installed in shared vessel save state; use same flag in both views.",
+    "empty": "Show dry empty tank; no fish art.",
+    "occupied": "Future separate water and fish overlay from actual stored contents; don't bake fish into empty artwork."
+  },
+  "notes": [
+    "Sailing mount projection uses the existing 38 degree model-camera settings. Artwork angles and deck registration are hand-estimated; verify against live gameplay.",
+    "Retain aspect ratios of source crops. Cabin occlusion polygons are provisional and must be verified in game. Restore original vessel artwork above live well inside the cabin polygon only; preserve water and base rendering.",
+    "Do not modify the base hull, deck, Liv, ward, or water FX. Do not render other equipment yet."
+  ]
+}
