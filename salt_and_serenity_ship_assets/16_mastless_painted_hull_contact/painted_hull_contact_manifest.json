@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 1,
+  "assetSet": "Mastless 13 / painted living hull contact",
+  "sourceArtwork": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/10_hull_waterfx/animated/",
+  "lockedGeometry": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/14_mastless_sailing_effects_locked/vessel_water_ward_manifest.json",
+  "spriteSize": [
+    1024,
+    1024
+  ],
+  "pivot": [
+    512,
+    584.05
+  ],
+  "directionOrder": [
+    "north",
+    "northeast",
+    "east",
+    "southeast",
+    "south",
+    "southwest",
+    "west",
+    "northwest"
+  ],
+  "stateOrder": [
+    "rest",
+    "cruise",
+    "fast"
+  ],
+  "frameCount": 8,
+  "directions": {
+    "north": {
+      "pivotPx": [
+        512,
+        584.05
+      ],
+      "sourceSprite": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/13_mastless_directional_sailing/vessel_north.png",
+      "exclusionMask": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/14_mastless_sailing_effects_locked/masks/exclude_north.png",
+      "states": {
+        "rest": {
+          "file": "contact_rest_north.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            210,
+            95
+          ],
+          "atlasSize": [
+            420,
+            380
+          ],
+          "drawRect": [
+            301,
+            684,
+            420,
+            190
+          ],
+          "fps": 5,
+          "sha256": "99f7b91ebb623f637f7d0966dfd68080b4fd6f2acc8606bf00fddd1d4b6b4df2",
+          "resolutionScale": 0.5
+        },
+        "cruise": {
+          "file": "contact_cruise_north.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            228,
+            139
+          ],
+          "atlasSize": [
+            456,
+            556
+          ],
+          "drawRect": [
+            283,
+            611,
+            456,
+            278
+          ],
+          "fps": 8,
+          "sha256": "d8c3223e420633090e92705f83bbe2f81e272962687685da3699be09548d4492",
+          "resolutionScale": 0.5
+        },
+        "fast": {
+          "file": "contact_fast_north.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            244,
+            177
+          ],
+          "atlasSize": [
+            488,
+            708
+          ],
+          "drawRect": [
+            267,
+            549,
+            488,
+            354
+          ],
+          "fps": 10,
+          "sha256": "343cea52612e7c99b03952807e693c6d167a3255ae7293eaf7aefa84ff5fa6eb",
+          "resolutionScale": 0.5
+        }
+      }
+    },
+    "northeast": {
+      "pivotPx": [
+        512,
+        584.05
+      ],
+      "sourceSprite": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/13_mastless_directional_sailing/vessel_northeast.png",
+      "exclusionMask": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/14_mastless_sailing_effects_locked/masks/exclude_northeast.png",
+      "states": {
+        "rest": {
+          "file": "contact_rest_northeast.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            317,
+            148
+          ],
+          "atlasSize": [
+            634,
+            592
+          ],
+          "drawRect": [
+            169,
+            539,
+            634,
+            296
+          ],
+          "fps": 5,
+          "sha256": "a10a209dfd8ff800eea68b779f558300c1f4bc58bf9be0ce0d078fd0d805ea2d",
+          "resolutionScale": 0.5
+        },
+        "cruise": {
+          "file": "contact_cruise_northeast.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            341,
+            188
+          ],
+          "atlasSize": [
+            682,
+            752
+          ],
+          "drawRect": [
+            151,
+            477,
+            682,
+            376
+          ],
+          "fps": 8,
+          "sha256": "32a9a3f0f6222b8218308123624cc189c36e788e37f62c4be4f06dd3cd5eaef4",
+          "resolutionScale": 0.5
+        },
+        "fast": {
+          "file": "contact_fast_northeast.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            359,
+            209
+          ],
+          "atlasSize": [
+            718,
+            836
+          ],
+          "drawRect": [
+            136,
+            450,
+            718,
+            418
+          ],
+          "fps": 10,
+          "sha256": "45baa8880185b5317d0d51c249a0e00f6529ee0000df50a15de5f66119a49a07",
+          "resolutionScale": 0.5
+        }
+      }
+    },
+    "east": {
+      "pivotPx": [
+        512,
+        584.05
+      ],
+      "sourceSprite": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/13_mastless_directional_sailing/vessel_east.png",
+      "exclusionMask": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/14_mastless_sailing_effects_locked/masks/exclude_east.png",
+      "states": {
+        "rest": {
+          "file": "contact_rest_east.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            401,
+            65
+          ],
+          "atlasSize": [
+            802,
+            260
+          ],
+          "drawRect": [
+            102,
+            623,
+            802,
+            130
+          ],
+          "fps": 5,
+          "sha256": "e124f71f008fb44a6788f50da8c2bc479e5b7169ddcf09db51f301b56d609f92",
+          "resolutionScale": 0.5
+        },
+        "cruise": {
+          "file": "contact_cruise_east.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            413,
+            77
+          ],
+          "atlasSize": [
+            826,
+            308
+          ],
+          "drawRect": [
+            85,
+            615,
+            826,
+            154
+          ],
+          "fps": 8,
+          "sha256": "3be82d34150a3bd56be3ee7956ecbc0ad053e0e42dfb8e9e791120faf9559cde",
+          "resolutionScale": 0.5
+        },
+        "fast": {
+          "file": "contact_fast_east.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            424,
+            114
+          ],
+          "atlasSize": [
+            848,
+            456
+          ],
+          "drawRect": [
+            69,
+            558,
+            848,
+            228
+          ],
+          "fps": 10,
+          "sha256": "f0b01892ba9753325e5d98d2fb6a48ef4332e8bb6a39905af022e3db9434470d",
+          "resolutionScale": 0.5
+        }
+      }
+    },
+    "southeast": {
+      "pivotPx": [
+        512,
+        584.05
+      ],
+      "sourceSprite": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/13_mastless_directional_sailing/vessel_southeast.png",
+      "exclusionMask": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/14_mastless_sailing_effects_locked/masks/exclude_southeast.png",
+      "states": {
+        "rest": {
+          "file": "contact_rest_southeast.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            299,
+            137
+          ],
+          "atlasSize": [
+            598,
+            548
+          ],
+          "drawRect": [
+            180,
+            536,
+            598,
+            274
+          ],
+          "fps": 5,
+          "sha256": "a9003e03e6511c9ee881b84cd189d1ecfe2bd7df84f8c808681f8b5d4a1bf472",
+          "resolutionScale": 0.5
+        },
+        "cruise": {
+          "file": "contact_cruise_southeast.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            334,
+            149
+          ],
+          "atlasSize": [
+            668,
+            596
+          ],
+          "drawRect": [
+            162,
+            530,
+            668,
+            298
+          ],
+          "fps": 8,
+          "sha256": "18605a36829de3fa26c1a440f8606a13810b530b436ed1962952ba85922c30ab",
+          "resolutionScale": 0.5
+        },
+        "fast": {
+          "file": "contact_fast_southeast.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            349,
+            192
+          ],
+          "atlasSize": [
+            698,
+            768
+          ],
+          "drawRect": [
+            143,
+            459,
+            698,
+            384
+          ],
+          "fps": 10,
+          "sha256": "1574eb2cb32aa892bed824dcb3d917ca80427d52f3fd5c95c188c2549cd7bbf7",
+          "resolutionScale": 0.5
+        }
+      }
+    },
+    "south": {
+      "pivotPx": [
+        512,
+        584.05
+      ],
+      "sourceSprite": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/13_mastless_directional_sailing/vessel_south.png",
+      "exclusionMask": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/14_mastless_sailing_effects_locked/masks/exclude_south.png",
+      "states": {
+        "rest": {
+          "file": "contact_rest_south.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            204,
+            121
+          ],
+          "atlasSize": [
+            408,
+            484
+          ],
+          "drawRect": [
+            309,
+            643,
+            408,
+            242
+          ],
+          "fps": 5,
+          "sha256": "5331e9ac370546155d693c553100415b8a46657caf3a070a56acd741733cbd26",
+          "resolutionScale": 0.5
+        },
+        "cruise": {
+          "file": "contact_cruise_south.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            232,
+            190
+          ],
+          "atlasSize": [
+            464,
+            760
+          ],
+          "drawRect": [
+            281,
+            520,
+            464,
+            380
+          ],
+          "fps": 8,
+          "sha256": "4d9d1ef579b4e107dd60843379643c0157e7da1f377f1c435cd64f501d45fff7",
+          "resolutionScale": 0.5
+        },
+        "fast": {
+          "file": "contact_fast_south.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            248,
+            232
+          ],
+          "atlasSize": [
+            496,
+            928
+          ],
+          "drawRect": [
+            266,
+            453,
+            496,
+            464
+          ],
+          "fps": 10,
+          "sha256": "65ea5037fb3b776bd8419060ff618706dd6496faf2fed2358e0b03ab7d977e37",
+          "resolutionScale": 0.5
+        }
+      }
+    },
+    "southwest": {
+      "pivotPx": [
+        512,
+        584.05
+      ],
+      "sourceSprite": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/13_mastless_directional_sailing/vessel_southwest.png",
+      "exclusionMask": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/14_mastless_sailing_effects_locked/masks/exclude_southwest.png",
+      "states": {
+        "rest": {
+          "file": "contact_rest_southwest.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            305,
+            142
+          ],
+          "atlasSize": [
+            610,
+            568
+          ],
+          "drawRect": [
+            245,
+            529,
+            610,
+            284
+          ],
+          "fps": 5,
+          "sha256": "2ff0d047f2d2df60541315d9d78524b25b9f2074f81ef8ee798d7d2124e32893",
+          "resolutionScale": 0.5
+        },
+        "cruise": {
+          "file": "contact_cruise_southwest.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            340,
+            180
+          ],
+          "atlasSize": [
+            680,
+            720
+          ],
+          "drawRect": [
+            196,
+            470,
+            680,
+            360
+          ],
+          "fps": 8,
+          "sha256": "4cef4dc6d5c30aa320dc21dd38d60df1d54a394762353517d0225c5d6d388b50",
+          "resolutionScale": 0.5
+        },
+        "fast": {
+          "file": "contact_fast_southwest.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            354,
+            198
+          ],
+          "atlasSize": [
+            708,
+            792
+          ],
+          "drawRect": [
+            185,
+            449,
+            708,
+            396
+          ],
+          "fps": 10,
+          "sha256": "bd16c34356bb92b156baa3935f8eb08f6bb22db0b78cb30f7bca8cb94db79171",
+          "resolutionScale": 0.5
+        }
+      }
+    },
+    "west": {
+      "pivotPx": [
+        512,
+        584.05
+      ],
+      "sourceSprite": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/13_mastless_directional_sailing/vessel_west.png",
+      "exclusionMask": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/14_mastless_sailing_effects_locked/masks/exclude_west.png",
+      "states": {
+        "rest": {
+          "file": "contact_rest_west.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            404,
+            66
+          ],
+          "atlasSize": [
+            808,
+            264
+          ],
+          "drawRect": [
+            113,
+            620,
+            808,
+            132
+          ],
+          "fps": 5,
+          "sha256": "36aee067c7966d7470236c9bd3b64d4b984cec34b911cd40f21c21ca34011a14",
+          "resolutionScale": 0.5
+        },
+        "cruise": {
+          "file": "contact_cruise_west.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            419,
+            77
+          ],
+          "atlasSize": [
+            838,
+            308
+          ],
+          "drawRect": [
+            100,
+            615,
+            838,
+            154
+          ],
+          "fps": 8,
+          "sha256": "9865af2360dc6a756a27324ec75ef30e4a802f57f54253d35557427b4e692b97",
+          "resolutionScale": 0.5
+        },
+        "fast": {
+          "file": "contact_fast_west.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            434,
+            114
+          ],
+          "atlasSize": [
+            868,
+            456
+          ],
+          "drawRect": [
+            91,
+            556,
+            868,
+            228
+          ],
+          "fps": 10,
+          "sha256": "e0580dc3a84af08f9dd45f610964380c68fa64270b308b5a5e3cd567000f343b",
+          "resolutionScale": 0.5
+        }
+      }
+    },
+    "northwest": {
+      "pivotPx": [
+        512,
+        584.05
+      ],
+      "sourceSprite": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/13_mastless_directional_sailing/vessel_northwest.png",
+      "exclusionMask": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/14_mastless_sailing_effects_locked/masks/exclude_northwest.png",
+      "states": {
+        "rest": {
+          "file": "contact_rest_northwest.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            312,
+            146
+          ],
+          "atlasSize": [
+            624,
+            584
+          ],
+          "drawRect": [
+            224,
+            542,
+            624,
+            292
+          ],
+          "fps": 5,
+          "sha256": "addeb6ab0b2667803e90ca4f2bf8a45c1d63b5a74034e798fa369fd50191ba94",
+          "resolutionScale": 0.5
+        },
+        "cruise": {
+          "file": "contact_cruise_northwest.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            338,
+            188
+          ],
+          "atlasSize": [
+            676,
+            752
+          ],
+          "drawRect": [
+            190,
+            476,
+            676,
+            376
+          ],
+          "fps": 8,
+          "sha256": "7394e477095675f8ae1a5e46268a8b0b706e4b8e9d04b66aea4fd46a8aa4d50a",
+          "resolutionScale": 0.5
+        },
+        "fast": {
+          "file": "contact_fast_northwest.webp",
+          "frameCount": 8,
+          "columns": 2,
+          "rows": 4,
+          "frameSize": [
+            354,
+            202
+          ],
+          "atlasSize": [
+            708,
+            808
+          ],
+          "drawRect": [
+            174,
+            465,
+            708,
+            404
+          ],
+          "fps": 10,
+          "sha256": "5e4e12d98e7e94603dbace40e444e07a49b4b006adb268cbfdc50a27b553b74a",
+          "resolutionScale": 0.5
+        }
+      }
+    }
+  },
+  "blend": {
+    "restToCruiseSpeed": [
+      0.04,
+      0.53
+    ],
+    "cruiseToFastSpeed": [
+      0.53,
+      1.0
+    ],
+    "restFps": 5,
+    "cruiseFps": 8,
+    "fastFps": 10,
+    "reducedMotionRate": 0.65,
+    "rule": "Use one continuous elapsed clock. For each state advance the cyclic frame phase according to time; normalized speed only blends states. Stationary/anchored/moored are rest; do not gate rest animation on speed."
+  },
+  "notes": "Original painted mast-era RGBA whitewater resampled along the approved model-space immersion contour, then masked against the exact new hull silhouette. All frames use original sprite-local pixels. Do not reproject or reuse old geometry at runtime. Half-resolution transparent atlases are preprocessed offline; drawRect remains the exact 1024px logical placement and is twice the source frame size. Guard padding protects the silhouette during bilinear scaling.",
+  "resolutionScale": 0.5
+}
