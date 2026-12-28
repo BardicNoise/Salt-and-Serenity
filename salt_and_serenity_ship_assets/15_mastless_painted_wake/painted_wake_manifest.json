@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 1,
+  "assetSet": "Mastless 13 / painted stern hybrid",
+  "originalArtSource": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/10_hull_waterfx/animated/",
+  "lockedManifest": "https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/14_mastless_sailing_effects_locked/vessel_water_ward_manifest.json",
+  "logicalSpriteSize": [
+    1024,
+    1024
+  ],
+  "pivot": [
+    512,
+    584.05
+  ],
+  "directionOrder": [
+    "north",
+    "northeast",
+    "east",
+    "southeast",
+    "south",
+    "southwest",
+    "west",
+    "northwest"
+  ],
+  "directions": {
+    "north": {
+      "sternOriginPx": [
+        512.0,
+        857.5
+      ],
+      "projectedHeadingUnit": [
+        0.0,
+        -1.0
+      ],
+      "projectedWakeWidthPx": 219.43,
+      "cruise": {
+        "file": "attached_cruise_north.webp",
+        "frameSize": [
+          234,
+          284
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          397,
+          770,
+          234,
+          284
+        ],
+        "atlasSize": [
+          936,
+          568
+        ],
+        "fps": 8,
+        "sha256": "7457a8a1fa462cad37de913e31cda6c79918d1922cb054881ab3fcaafd9bff79"
+      },
+      "fast": {
+        "file": "attached_fast_north.webp",
+        "frameSize": [
+          294,
+          310
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          366,
+          771,
+          294,
+          310
+        ],
+        "atlasSize": [
+          1176,
+          620
+        ],
+        "fps": 10,
+        "sha256": "3d07fd61798ac4f6bd0f0a7befee0a2d9ce2a3c368dec2702a2488f24a5f9e41"
+      }
+    },
+    "northeast": {
+      "sternOriginPx": [
+        226.89,
+        784.79
+      ],
+      "projectedHeadingUnit": [
+        0.853034,
+        -0.521856
+      ],
+      "projectedWakeWidthPx": 162.459,
+      "cruise": {
+        "file": "attached_cruise_northeast.webp",
+        "frameSize": [
+          242,
+          228
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          66,
+          707,
+          242,
+          228
+        ],
+        "atlasSize": [
+          968,
+          456
+        ],
+        "fps": 8,
+        "sha256": "f992385c7f33ed49881a827a67f2f853c2e2c954e70e2219a2f9b3ce4286ad9d"
+      },
+      "fast": {
+        "file": "attached_fast_northeast.webp",
+        "frameSize": [
+          277,
+          264
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          28,
+          693,
+          277,
+          264
+        ],
+        "atlasSize": [
+          1108,
+          528
+        ],
+        "fps": 10,
+        "sha256": "d7bf776ad8bdbabd35c749b66e08f91c5f22da3107a10dea09befaee3da771f6"
+      }
+    },
+    "east": {
+      "sternOriginPx": [
+        108.8,
+        609.26
+      ],
+      "projectedHeadingUnit": [
+        1.0,
+        0.0
+      ],
+      "projectedWakeWidthPx": 135.095,
+      "cruise": {
+        "file": "attached_cruise_east.webp",
+        "frameSize": [
+          196,
+          153
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          -22,
+          537,
+          196,
+          153
+        ],
+        "atlasSize": [
+          784,
+          306
+        ],
+        "fps": 8,
+        "sha256": "f814f3a7aca40c9450ca0d1693d0190bab19a001bf2794f67f51f8911eb1be14"
+      },
+      "fast": {
+        "file": "attached_fast_east.webp",
+        "frameSize": [
+          203,
+          181
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          -41,
+          516,
+          203,
+          181
+        ],
+        "atlasSize": [
+          812,
+          362
+        ],
+        "fps": 10,
+        "sha256": "7e67b66b887986aef945e35a02908489256a7d1ca0bd5406dbfe0bf0cb11d4e7"
+      }
+    },
+    "southeast": {
+      "sternOriginPx": [
+        226.89,
+        433.73
+      ],
+      "projectedHeadingUnit": [
+        0.853034,
+        0.521856
+      ],
+      "projectedWakeWidthPx": 162.459,
+      "cruise": {
+        "file": "attached_cruise_southeast.webp",
+        "frameSize": [
+          231,
+          205
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          66,
+          301,
+          231,
+          205
+        ],
+        "atlasSize": [
+          924,
+          410
+        ],
+        "fps": 8,
+        "sha256": "e3c4a63989fdfa530410c1df21cb494054ae55d9fdfce1de7c9cc850f656599b"
+      },
+      "fast": {
+        "file": "attached_fast_southeast.webp",
+        "frameSize": [
+          263,
+          251
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          31,
+          268,
+          263,
+          251
+        ],
+        "atlasSize": [
+          1052,
+          502
+        ],
+        "fps": 10,
+        "sha256": "1f2dcffd8f3bfad7c7ad937459754e476d6e63874de316bee5ed38ec42f56960"
+      }
+    },
+    "south": {
+      "sternOriginPx": [
+        512.0,
+        361.03
+      ],
+      "projectedHeadingUnit": [
+        0.0,
+        1.0
+      ],
+      "projectedWakeWidthPx": 219.43,
+      "cruise": {
+        "file": "attached_cruise_south.webp",
+        "frameSize": [
+          255,
+          306
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          386,
+          153,
+          255,
+          306
+        ],
+        "atlasSize": [
+          1020,
+          612
+        ],
+        "fps": 8,
+        "sha256": "ff604b7b1bb27596c5e7648a456dc5f5d3b5c201c6ab839fc791bcc08c891bfc"
+      },
+      "fast": {
+        "file": "attached_fast_south.webp",
+        "frameSize": [
+          294,
+          343
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          357,
+          112,
+          294,
+          343
+        ],
+        "atlasSize": [
+          1176,
+          686
+        ],
+        "fps": 10,
+        "sha256": "306ca596dbf6f5661c06240b34f577c7cd956c5db2eb18cc8db844f389478ef5"
+      }
+    },
+    "southwest": {
+      "sternOriginPx": [
+        797.11,
+        433.73
+      ],
+      "projectedHeadingUnit": [
+        -0.853034,
+        0.521856
+      ],
+      "projectedWakeWidthPx": 162.459,
+      "cruise": {
+        "file": "attached_cruise_southwest.webp",
+        "frameSize": [
+          232,
+          219
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          726,
+          297,
+          232,
+          219
+        ],
+        "atlasSize": [
+          928,
+          438
+        ],
+        "fps": 8,
+        "sha256": "35103bf2b286fbe214dc3173fe67e632c40a34f60c0d148a70567fab70739e19"
+      },
+      "fast": {
+        "file": "attached_fast_southwest.webp",
+        "frameSize": [
+          265,
+          252
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          729,
+          264,
+          265,
+          252
+        ],
+        "atlasSize": [
+          1060,
+          504
+        ],
+        "fps": 10,
+        "sha256": "f75acdac201c08f37063693a0f2fd41fd0d77af96da612676bb925133ae0dd89"
+      }
+    },
+    "west": {
+      "sternOriginPx": [
+        915.2,
+        609.26
+      ],
+      "projectedHeadingUnit": [
+        -1.0,
+        0.0
+      ],
+      "projectedWakeWidthPx": 135.095,
+      "cruise": {
+        "file": "attached_cruise_west.webp",
+        "frameSize": [
+          185,
+          142
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          858,
+          539,
+          185,
+          142
+        ],
+        "atlasSize": [
+          740,
+          284
+        ],
+        "fps": 8,
+        "sha256": "57d4bb74ac3e061cc8e980b120ea437cefb24a034435d358f0b583967e829a32"
+      },
+      "fast": {
+        "file": "attached_fast_west.webp",
+        "frameSize": [
+          203,
+          181
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          859,
+          520,
+          203,
+          181
+        ],
+        "atlasSize": [
+          812,
+          362
+        ],
+        "fps": 10,
+        "sha256": "8ec6d7d39c780a8cb29b758c17190fdfa1e109f030e52136d92694830575e910"
+      }
+    },
+    "northwest": {
+      "sternOriginPx": [
+        797.11,
+        784.79
+      ],
+      "projectedHeadingUnit": [
+        -0.853034,
+        -0.521856
+      ],
+      "projectedWakeWidthPx": 162.459,
+      "cruise": {
+        "file": "attached_cruise_northwest.webp",
+        "frameSize": [
+          250,
+          223
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          717,
+          699,
+          250,
+          223
+        ],
+        "atlasSize": [
+          1000,
+          446
+        ],
+        "fps": 8,
+        "sha256": "2cc89ee211f5d75075f1862463a23c91976119e727c697fbc0a7db535753e0f2"
+      },
+      "fast": {
+        "file": "attached_fast_northwest.webp",
+        "frameSize": [
+          283,
+          257
+        ],
+        "columns": 4,
+        "rows": 2,
+        "frameCount": 8,
+        "drawRect": [
+          719,
+          700,
+          283,
+          257
+        ],
+        "atlasSize": [
+          1132,
+          514
+        ],
+        "fps": 10,
+        "sha256": "768469afcf4d9154cebc2b23544163fba0d0000e16a9fb714a16d44e21c32af0"
+      }
+    }
+  },
+  "trail": {
+    "cruise": {
+      "file": "trail_cruise.webp",
+      "frameSize": [
+        96,
+        128
+      ],
+      "columns": 4,
+      "rows": 2,
+      "frameCount": 8,
+      "atlasSize": [
+        384,
+        256
+      ],
+      "anchor": [
+        48,
+        64
+      ],
+      "axis": "positive local y points away from vessel; rotate only this detached water texture along saved trajectory tangent",
+      "fps": 8,
+      "sha256": "b2041787f9ea86bcbed877c57f5f2d53dc58e9c7f4d457a33805578b278d1e05"
+    },
+    "fast": {
+      "file": "trail_fast.webp",
+      "frameSize": [
+        96,
+        128
+      ],
+      "columns": 4,
+      "rows": 2,
+      "frameCount": 8,
+      "atlasSize": [
+        384,
+        256
+      ],
+      "anchor": [
+        48,
+        64
+      ],
+      "axis": "positive local y points away from vessel; rotate only this detached water texture along saved trajectory tangent",
+      "fps": 10,
+      "sha256": "f4e829cc5e44fa21e464f060655dd9a0d17a684740884fafc641dccbdeabfa3b"
+    },
+    "placement": {
+      "minimumSampleSpacingInWidth": 0.27,
+      "maximumSampleSpacingInWidth": 0.4,
+      "initialWidthFactor": 0.7,
+      "maximumWidthFactor": 1.65,
+      "lengthToWidth": 1.6,
+      "lifetimeSec": 3.5,
+      "cruiseOpacity": 0.4,
+      "fastOpacity": 0.62,
+      "note": "Stamp overlapping textures along the saved world-space centerline; each sample keeps its original direction, speed and time. Fade from age, not current heading."
+    }
+  },
+  "notes": "Exact original Mastless 13 stern origins. The old wake art was reprojected offline to the current stern width, centered on the new stern origin and masked using the new vessel silhouette. The old hull dimensions and old destination positions are not runtime inputs."
+}
