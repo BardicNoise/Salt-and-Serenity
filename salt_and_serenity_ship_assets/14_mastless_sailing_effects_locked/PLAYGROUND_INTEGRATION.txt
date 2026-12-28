@@ -1,0 +1,45 @@
+SALT & SERENITY — LOCKED MASTLESS 13 WATER AND WARD REPLACEMENT
+IMPLEMENT EXACTLY; DO NOT RECALIBRATE, REDRAW, OR IMPROVISE
+
+Prerequisite: the folder 14_mastless_sailing_effects_locked must first exist in the repository at:
+https://github.com/BardicNoise/Salt-and-Serenity/tree/main/salt_and_serenity_ship_assets/14_mastless_sailing_effects_locked
+The following raw base is intentionally exact:
+https://raw.githubusercontent.com/BardicNoise/Salt-and-Serenity/main/salt_and_serenity_ship_assets/14_mastless_sailing_effects_locked/
+
+Read these exact files:
+- vessel_water_ward_manifest.json
+- mastless13Effects.mjs
+Keep the eight original Mastless 13 vessel PNGs referenced in the manifest; these are not replacements for the vessel artwork.
+Load ward/, foam/, and masks/ relative to the new raw base exactly as defined by the manifest. Check HTTP status and decoded dimensions. If any file cannot be retrieved, STOP and identify its exact URL. Do NOT invent paths, geometry, or alternate assets; do not silently fall back to legacy geometry.
+
+TASK
+Replace all active Mastless 13 sailing and harbor water-contact and ward rendering with the supplied locked assets and runtime. Review directionalSailingSystem.ts, oceanSystem.ts, hinesbendScene.ts, App.tsx, vesselAttachmentSystem.ts and WaterDiagnosticsPanel.tsx before modifications. Existing Deck V2 is not part of this replacement. Do not regenerate a hull contour, infer image borders, mirror one direction, estimate a socket, adjust a pivot, or move art. The supplied geometry was calculated from the original SHA-matched 3D model and inspected on each of the eight exact PNGs. The existing 1024 x 1024 rendering pivot is [512,584.05]; physical waterline y=.025 is independent of this pivot.
+
+1. ATOMIC DIRECTION BUNDLE
+Use exactly one active heading ID per frame: north, northeast, east, southeast, south, southwest, west, northwest. The corresponding hull PNG, contact atlas, bow atlas, exclusion mask and ward overlay form one indivisible bundle. Use the current direction-specific PNGs directly; no generic sprite rotation or independent direction smoothing. If crossfade is indispensable, render entire direction bundles independently to separate layers and crossfade the entire layers, never positions or individual components. Prefer atomic switching initially. Keep existing current sprite sizing and camera.
+
+2. LOCKED TRANSFORM
+Work in the original 1024 x 1024 sprite pixel space. With the current vessel's world position, scale, visual bob and roll, apply one transform equivalent to:
+T(vessel position + bob) * R(visual roll only) * S(existing sprite scale) * T(-512,-584.05).
+If existing renderer already establishes this matrix, reuse it and do NOT apply another one.
+Camera world-to-screen transform is applied once outside. NEVER rotate by heading because each image already depicts its heading. Set (0,0) to the top-left of the full sprite. Exact draw order:
+  ocean/background -> world-space wake -> directional contact atlas + bow atlas -> original directional vessel -> matching directional ward overlay -> existing UI.
+Use drawMastlessContact and drawMastlessBoatAndWard from the provided module or port their logic line for line if TypeScript requires it. In sailing and harbor, call one owner only; remove all duplicate drawing paths. The ward overlay is transparent 1024x1024 with the actual crystal already positioned and physically occluded by the ship in that direction. Draw it at (0,0,1024,1024) using the SAME matrix as the hull. DO NOT pass wardMountPx into drawImage. That mount is for diagnostics and future effects only.
+Disable/remove the previous single-orientation protective_ward_crystal.png draw path for sailing/harbor; use only the new matched ward overlay. Keep the existing Deck V2 ward sprite, mount, collider, size, and gameplay behavior EXACTLY as they are.
+
+3. SUPPLIED FOAM ANIMATIONS ARE AUTHORITATIVE
+Use each direction's contactAtlas and bowAtlas frameCount, columns, rows, frameSize, drawRect, atlasSize and periodSec verbatim. The drawRect is in full source sprite pixels and is NOT a normalized coordinate, not a crop of the vessel, nor a world offset. The atlas frame's source rectangle is sorted row-major (column = frame % columns, row = floor(frame / columns)). Draw to drawRect using the existing shared transform. Use the supplied module's continuous elapsed seconds and interpolated frame phase. Contact continues at rest; bow strength scales with normalized current speed; bow is off when moored, anchored or stationary. The frames are already masked against the actual vessel silhouette. Do not retint or add an ellipse, arbitrary hull foam, or old sprite-shaped white water.
+Remove or unconditionally disable on active Mastless 13 all 09-era / 10_hull_waterfx imported static or animated foam, reinforced foam, alignedFoam, old shadow axes, old bow crest/wake origin calculations and procedural hull effects that duplicate this pack. Do not restore them on diagnostic toggles. Existing ocean base layers, waves, shoreline effects, surface animals and fishing indicators remain intact. The supplied exclusionMask is white opaque on the painted ship footprint and transparent outside; it is for proof/debug or clipping extra vessel-local water on a separate effect layer. Never apply destination-out to the actual ocean or ship.
+
+4. WORLD-SPACE SINGLE WAKE
+Integrate the supplied MastlessWake class into the active sailing/harbor scene. Instantiate once per vessel/session; keep samples through direction changes and stops; clear only for genuine scene teleport/reset. Use getSternEmitter(set, direction, spriteToWorld) to derive active stern emission from the exact manifest coordinates, with the same sprite-to-world transform as the ship (no world-to-screen applied yet). If bob is already purely screen-space, omit that screen-only bob from the world matrix; do not invert camera or add another pivot. worldUnitsPerSpritePx = length of world matrix's x axis, not screen pixels. Use actual normalized forward speed, elapsed seconds, actual world heading vector and moored/anchored state. Store emitted positions in world space, never in vessel-local or screen space. Draw with current worldToScreen mapping and zoom only. On sharp heading jumps, do not bridge unrelated emission points. No emission at zero speed; the prior trail fades out naturally. No legacy stern wake sprite, twin stream, or old wake emitter is permitted. Draw the single cohesive wake below the directional contact/hull/ward stack.
+Only use time-based animation; do not freeze when stopped. Ocean animation remains its own continuous clock.
+
+5. DIAGNOSTIC PROOF
+Add an explicit asset set label: Mastless 13 / Locked geometry v2. Debug overlay must use the exact manifest pivot, bowDisplacementOriginPx, sternWakeOriginPx, wardMountPx and immersionContourPx. The cyan contour is a projected physical waterplane cross-section, so its far side legitimately passes behind opaque hull/cabin. It is NOT the outline of transparent image padding. Report heading, speed, actual resolved source URLs, original sprite dimensions, active atlas frame, drawRect, exact loaded ward path, actual world stern emitter, and a count of legacy effect draw calls (must be 0). Assert one hull and at most one ward per render frame. Debug overlay is OFF normally.
+
+6. STRICT SCOPE
+No change to approved 8 Mastless 13 original hull PNGs, Deck V2, Liv artwork, deck camera 1.42x, deck movement/collision/depth sorting, existing protective ward ability/lore, fishing/harbor systems, save data, UI, ocean textures, or existing sound. Do not create future equipment or new placeholders. Do not edit manually calibrated coordinates or atlas dimensions. Do not rebuild unrelated systems.
+
+7. ACCEPTANCE
+Verify network load of all 8 hulls, 8 wards, 8 masks and 16 atlas files. Check all 8 directions in idle, cruise and fast mode, a continuous full-circle turn, abrupt turns, anchoring, stop/fade and docking, camera zoom, then entering and leaving the unchanged Deck V2. Verify no old foam effect remains active. Ward base must stay on the same physical deck location, with correct near railing occlusion, no independent positional interpolation. If the real browser cannot be run, state that visual verification is pending instead of claiming success. Provide source files changed, explicit old paths disabled, exact loaded URLs, validation results, and remaining limitations. Update GDD with the locked replacement and export the playable preview. NO adjustments unless user supplies visual evidence and approves a change.
