@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 1,
+  "equipmentId": "livewell",
+  "variant": "starter",
+  "state": "recessed_v2_static_composite_QA_passed_live_playtest_pending",
+  "sharedMount": {
+    "description": "Centered, forward of cabin and aft of ward; walks around both sides",
+    "modelXYZ": [
+      0,
+      0.137,
+      0.12
+    ],
+    "footprintWidthModel": 0.18,
+    "footprintLengthModel": 0.16
+  },
+  "deck": {
+    "baseAsset": "12_modular_deck_v2/deck_base.png",
+    "foregroundAsset": "12_modular_deck_v2/bow_foreground.png",
+    "canvasSize": [
+      1024,
+      1536
+    ],
+    "image": "livewell_deck_recessed_empty.png",
+    "sourceRect": [
+      0,
+      0,
+      872,
+      432
+    ],
+    "drawRect": [
+      403,
+      704,
+      218,
+      108
+    ],
+    "footprintPolygon": [
+      [
+        410,
+        705
+      ],
+      [
+        614,
+        705
+      ],
+      [
+        621,
+        812
+      ],
+      [
+        403,
+        812
+      ]
+    ],
+    "groundAnchor": [
+      512,
+      812
+    ],
+    "interactionPoints": [
+      [
+        365,
+        760
+      ],
+      [
+        659,
+        760
+      ]
+    ],
+    "depthSort": "Use projected deck groundAnchor Y; do not use sprite top or image center.",
+    "artworkNote": "Artwork ground plane matches the existing footprint polygon; the brass rim is flush with the deck. Preserve collision and groundAnchor."
+  },
+  "sailing": {
+    "baseFolder": "salt_and_serenity_ship_assets/13_mastless_directional_sailing",
+    "baseCanvasSize": [
+      1024,
+      1024
+    ],
+    "pivot": [
+      512,
+      584.05
+    ],
+    "atlas": "livewell_sailing_recessed_atlas.png",
+    "atlasSize": [
+      2048,
+      768
+    ],
+    "referenceManifest": "salt_and_serenity_ship_assets/13_mastless_directional_sailing/vessel_sprite_manifest.json",
+    "directions": {
+      "south": {
+        "sourceRect": [
+          118,
+          84,
+          276,
+          216
+        ],
+        "drawRect": [
+          443,
+          542,
+          138,
+          108
+        ],
+        "mountPx": [
+          512,
+          596.12
+        ],
+        "cabinOcclusionPolygon": []
+      },
+      "southwest": {
+        "sourceRect": [
+          548,
+          56,
+          440,
+          272
+        ],
+        "drawRect": [
+          324,
+          508,
+          220,
+          136
+        ],
+        "mountPx": [
+          434.42,
+          576.34
+        ],
+        "cabinOcclusionPolygon": []
+      },
+      "west": {
+        "sourceRect": [
+          1106,
+          108,
+          348,
+          168
+        ],
+        "drawRect": [
+          315,
+          487,
+          174,
+          84
+        ],
+        "mountPx": [
+          402.29,
+          528.57
+        ],
+        "cabinOcclusionPolygon": []
+      },
+      "northwest": {
+        "sourceRect": [
+          1572,
+          56,
+          440,
+          272
+        ],
+        "drawRect": [
+          324,
+          413,
+          220,
+          136
+        ],
+        "mountPx": [
+          434.42,
+          480.81
+        ],
+        "cabinOcclusionPolygon": [
+          [
+            800,
+            492
+          ],
+          [
+            654,
+            392
+          ],
+          [
+            562,
+            420
+          ],
+          [
+            474,
+            490
+          ],
+          [
+            461,
+            516
+          ],
+          [
+            458,
+            553
+          ],
+          [
+            480,
+            560
+          ],
+          [
+            482,
+            617
+          ],
+          [
+            638,
+            703
+          ],
+          [
+            785,
+            631
+          ],
+          [
+            799,
+            605
+          ]
+        ]
+      },
+      "north": {
+        "sourceRect": [
+          118,
+          468,
+          276,
+          216
+        ],
+        "drawRect": [
+          443,
+          407,
+          138,
+          108
+        ],
+        "mountPx": [
+          512,
+          461.03
+        ],
+        "cabinOcclusionPolygon": [
+          [
+            380,
+            451
+          ],
+          [
+            512,
+            429
+          ],
+          [
+            646,
+            451
+          ],
+          [
+            654,
+            489
+          ],
+          [
+            646,
+            580
+          ],
+          [
+            626,
+            708
+          ],
+          [
+            394,
+            708
+          ],
+          [
+            375,
+            580
+          ],
+          [
+            375,
+            489
+          ]
+        ]
+      },
+      "northeast": {
+        "sourceRect": [
+          548,
+          440,
+          440,
+          272
+        ],
+        "drawRect": [
+          480,
+          413,
+          220,
+          136
+        ],
+        "mountPx": [
+          589.58,
+          480.81
+        ],
+        "cabinOcclusionPolygon": [
+          [
+            224,
+            492
+          ],
+          [
+            370,
+            392
+          ],
+          [
+            462,
+            420
+          ],
+          [
+            550,
+            490
+          ],
+          [
+            563,
+            516
+          ],
+          [
+            566,
+            553
+          ],
+          [
+            544,
+            560
+          ],
+          [
+            542,
+            617
+          ],
+          [
+            386,
+            703
+          ],
+          [
+            239,
+            631
+          ],
+          [
+            225,
+            605
+          ]
+        ]
+      },
+      "east": {
+        "sourceRect": [
+          1106,
+          492,
+          348,
+          168
+        ],
+        "drawRect": [
+          535,
+          487,
+          174,
+          84
+        ],
+        "mountPx": [
+          621.71,
+          528.57
+        ],
+        "cabinOcclusionPolygon": []
+      },
+      "southeast": {
+        "sourceRect": [
+          1572,
+          440,
+          440,
+          272
+        ],
+        "drawRect": [
+          480,
+          508,
+          220,
+          136
+        ],
+        "mountPx": [
+          589.58,
+          576.34
+        ],
+        "cabinOcclusionPolygon": []
+      }
+    },
+    "visualFootprintModel": {
+      "width": 0.15,
+      "length": 0.19,
+      "cameraElevationDeg": 38,
+      "note": "Artwork footprint only; shared mount and original gameplay footprint are deliberately unchanged."
+    }
+  },
+  "stateRules": {
+    "installed": "Only show if installed in shared vessel save state; use same flag in both views.",
+    "empty": "Show water in the recessed hull compartment; no fish art when stored catch count is zero.",
+    "occupied": "Render fish separately, clipped within the water opening, based on actual stored catch. Do not bake fish into the base sprites."
+  },
+  "notes": [
+    "The v2 sprites are individually painted with the same thin brass rim, interior water recessed below deck, and a small bow-end latch. Do not rotate an image in screen space.",
+    "Sailing art has been resampled at 2x target draw dimensions for the 38-degree orthographic camera; preserve these explicit source and draw rectangles. Visual rectangle is 0.15 model units wide by 0.19 long, aligned with the vessel bow axis. Shared mount and gameplay footprint remain unchanged.",
+    "Keep existing cabin occlusion polygons and draw the original cabin above the live well for north-facing views; do not modify the vessel base artwork or water FX.",
+    "Preserve deck footprint polygon, interaction points and groundAnchor. This is an artwork-only revision; preserve installed state, attachment math, collision, ward, engine, Liv and other systems.",
+    "Previous assets and manifest are retained alongside these versioned files for rollback. Verify the v2 art during live rotation and deck movement before shipping."
+  ]
+}
